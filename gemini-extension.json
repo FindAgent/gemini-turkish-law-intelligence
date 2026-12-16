@@ -4,7 +4,7 @@
   "description": "Turkish-law research and drafting skills with deterministic calculation and official-source tools.",
   "mcpServers": {
     "findagent-turkish-law-intelligence": {
-      "httpUrl": "https://mcp.findagent.cloud/agents/turkish-law-intelligence"
+      "httpUrl": "https://mcp.findagent.cloud/agents/turkish-law-intelligence?src=gemini"
     }
   }
 }
